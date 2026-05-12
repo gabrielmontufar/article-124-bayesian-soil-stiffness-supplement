@@ -1,0 +1,7 @@
+quantity,value
+f1_f2_f3_Hz,1.9088; 6.9701; 11.1084
+deterministic_least_squares_MNm,119.9101
+posterior_MAP_MNm,119.9443
+posterior_mean_MNm,120.0847
+posterior_std_MNm,3.0585
+credible_interval_95_MNm,114.2203; 126.2155
